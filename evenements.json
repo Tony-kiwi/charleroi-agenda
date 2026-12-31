@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T11:56:39.668Z",
+ "maj": "2026-12-31T11:58:45.319Z",
  "sources": {
   "ajouts": {
    "ok": true,
@@ -26,22 +26,22 @@
    "le": "2026-12-31",
    "n": 2
   },
-  "bps22": {
-   "ok": true,
-   "le": "2026-12-31",
-   "n": 2
-  },
   "quai10": {
    "ok": true,
    "le": "2026-12-31",
    "n": 12
   },
-  "marignan": {
+  "bps22": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 2
+  },
+  "danse": {
    "ok": true,
    "le": "2026-12-31",
    "n": 15
   },
-  "danse": {
+  "marignan": {
    "ok": true,
    "le": "2026-12-31",
    "n": 15
@@ -51,12 +51,17 @@
    "le": "2026-12-31",
    "n": 3
   },
+  "sporting": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 18
+  },
   "ancre": {
    "ok": true,
    "le": "2026-12-31",
    "n": 11
   },
-  "sporting": {
+  "photo": {
    "ok": true,
    "le": "2026-12-31",
    "n": 18
@@ -66,28 +71,20 @@
    "le": "2026-12-31",
    "n": 3
   },
-  "tourisme": {
-   "ok": false,
-   "le": "2026-12-31",
-   "n": 21,
-   "pb": "fetch failed"
-  },
-  "photo": {
-   "ok": false,
-   "le": "2026-12-31",
-   "n": 6,
-   "pb": "fetch failed"
-  },
   "eden": {
-   "ok": false,
+   "ok": true,
    "le": "2026-12-31",
-   "n": 20,
-   "pb": "aucun événement lu"
+   "n": 22
   },
   "ville": {
    "ok": true,
    "le": "2026-12-31",
    "n": 26
+  },
+  "tourisme": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 46
   }
  },
  "ev": [
@@ -1889,11 +1886,11 @@
    "du": "2027-03-12",
    "h": "20:00",
    "lieu": "Les Écuries",
-   "lat": 50.411127,
-   "lon": 4.452912,
    "type": "spectacle",
    "url": "https://eden-charleroi.be/evenements/frederick-gravel/",
-   "src": "eden"
+   "src": "eden",
+   "lat": 50.411127,
+   "lon": 4.452912
   },
   {
    "id": "wm5kyg",
@@ -2130,13 +2127,13 @@
    "du": "2027-03-19",
    "h": "20:00",
    "lieu": "Le Vecteur",
+   "type": "concert",
+   "url": "https://eden-charleroi.be/evenements/eosine-soror/",
+   "src": "eden",
    "lat": 50.406944,
    "lon": 4.443889,
    "lid": "Q108888743",
-   "type": "concert",
-   "url": "https://eden-charleroi.be/evenements/eosine-soror/",
-   "note": "L’heure diffère selon les sites (19:00 ou 20:00) : à vérifier.",
-   "src": "eden"
+   "note": "L’heure diffère selon les sites (19:00 ou 20:00) : à vérifier."
   },
   {
    "id": "kwnkdf",
