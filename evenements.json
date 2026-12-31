@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T10:53:31.493Z",
+ "maj": "2026-12-31T11:54:01.871Z",
  "sources": {
   "ajouts": {
    "ok": true,
@@ -16,26 +16,60 @@
    "le": "2026-12-31",
    "n": 19
   },
-  "pba": {
+  "marignan": {
    "ok": true,
    "le": "2026-12-31",
-   "n": 87
+   "n": 15
   },
-  "ancre": {
+  "danse": {
    "ok": true,
    "le": "2026-12-31",
-   "n": 11
+   "n": 15
   },
   "vecteur": {
    "ok": true,
    "le": "2026-12-31",
    "n": 2
   },
-  "sporting": {
-   "ok": false,
+  "bps22": {
+   "ok": true,
    "le": "2026-12-31",
-   "n": 9,
-   "pb": "fetch failed"
+   "n": 2
+  },
+  "pba": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 87
+  },
+  "musees": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 3
+  },
+  "ancre": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 11
+  },
+  "photo": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 18
+  },
+  "sporting": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 18
+  },
+  "quai10": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 12
+  },
+  "cazier": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 3
   },
   "eden": {
    "ok": true,
@@ -46,6 +80,11 @@
    "ok": true,
    "le": "2026-12-31",
    "n": 26
+  },
+  "tourisme": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 46
   }
  },
  "ev": [
@@ -63,7 +102,7 @@
    "src": "ville"
   },
   {
-   "id": "rplplk",
+   "id": "1xuj8ub",
    "nom": "Exposition : Anita Molinero — Sculpture is not dead",
    "du": "2026-09-26",
    "au": "2027-01-03",
@@ -72,8 +111,86 @@
    "lon": 4.445864,
    "lid": "Q2876625",
    "type": "expo",
-   "url": "https://www.charleroi.be/agenda/expo-anita-molinero-sculpture-is-not-dead",
-   "src": "ville"
+   "url": "https://www.bps22.be/fr/expositions/anita-molinero",
+   "src": "bps22"
+  },
+  {
+   "id": "b5fr4e",
+   "nom": "Exposition : Audrey & Maxime Jean-Baptiste « Écoutez le battement de nos images »",
+   "du": "2026-10-03",
+   "au": "2027-01-24",
+   "lieu": "Musée de la Photographie",
+   "lat": 50.388056,
+   "lon": 4.405833,
+   "lid": "Q1955717",
+   "type": "expo",
+   "url": "https://www.museephoto.be/news/877/65/Audrey-Maxime-Jean-Baptiste-Écoutez-le-battement-de-nos-images/d,ExpositionsTemporaires-Gabarit-Article.html",
+   "src": "photo"
+  },
+  {
+   "id": "5p8dja",
+   "nom": "Exposition : Charles Paulicevich. NOUS, la réserve",
+   "du": "2026-10-03",
+   "au": "2027-01-24",
+   "lieu": "Musée de la Photographie",
+   "lat": 50.388056,
+   "lon": 4.405833,
+   "lid": "Q1955717",
+   "type": "expo",
+   "url": "https://www.museephoto.be/news/868/65/Charles-Paulicevich.-NOUS-la-réserve/d,ExpositionsTemporaires-Gabarit-Article.html",
+   "src": "photo"
+  },
+  {
+   "id": "91gcp",
+   "nom": "Exposition : Julie Mignon. La ferme des Halleux",
+   "du": "2026-10-03",
+   "au": "2027-01-24",
+   "lieu": "Musée de la Photographie",
+   "lat": 50.388056,
+   "lon": 4.405833,
+   "lid": "Q1955717",
+   "type": "expo",
+   "url": "https://www.museephoto.be/news/880/65/Julie-Mignon.-La-ferme-des-Halleux/d,ExpositionsTemporaires-Gabarit-Article.html",
+   "src": "photo"
+  },
+  {
+   "id": "12rlnag",
+   "nom": "Exposition : Juliette Agnel. Éternité primordiale",
+   "du": "2026-10-03",
+   "au": "2027-01-24",
+   "lieu": "Musée de la Photographie",
+   "lat": 50.388056,
+   "lon": 4.405833,
+   "lid": "Q1955717",
+   "type": "expo",
+   "url": "https://www.museephoto.be/news/871/65/Juliette-Agnel.-Éternité-primordiale/d,ExpositionsTemporaires-Gabarit-Article.html",
+   "src": "photo"
+  },
+  {
+   "id": "1ia8w7q",
+   "nom": "Exposition : Marin Driguez. Ce qui demeure",
+   "du": "2026-10-03",
+   "au": "2027-01-24",
+   "lieu": "Musée de la Photographie",
+   "lat": 50.388056,
+   "lon": 4.405833,
+   "lid": "Q1955717",
+   "type": "expo",
+   "url": "https://www.museephoto.be/news/874/65/Marin-Driguez.-Ce-qui-demeure/d,ExpositionsTemporaires-Gabarit-Article.html",
+   "src": "photo"
+  },
+  {
+   "id": "mpb9ll",
+   "nom": "Exposition : Regards croisés",
+   "du": "2026-10-03",
+   "au": "2027-09-19",
+   "lieu": "Musée de la Photographie",
+   "lat": 50.388056,
+   "lon": 4.405833,
+   "lid": "Q1955717",
+   "type": "expo",
+   "url": "https://www.museephoto.be/news/884/65/Regards-croisés/d,ExpositionsTemporaires-Gabarit-Article.html",
+   "src": "photo"
   },
   {
    "id": "1wiysu4",
@@ -164,8 +281,8 @@
    "src": "ville"
   },
   {
-   "id": "15t1uuz",
-   "nom": "« Si ce n’est moi, c’est donc ton frère » : une comédie 100% british au Théâtre Marignan !",
+   "id": "3vewsf",
+   "nom": "Si ce n’est moi, c’est donc ton frère",
    "du": "2026-12-11",
    "au": "2027-01-10",
    "lieu": "Théâtre Marignan",
@@ -173,8 +290,8 @@
    "lon": 4.440386,
    "lid": "o1129264025",
    "type": "spectacle",
-   "url": "https://www.charleroi.be/agenda/une-comedie-100-british-au-theatre-marignan",
-   "src": "ville"
+   "url": "https://www.theatremarignan.be/etn/si-ce-nest-moi-cest-donc-ton-frere/",
+   "src": "marignan"
   },
   {
    "id": "14tyc68",
@@ -215,6 +332,18 @@
    "src": "ville"
   },
   {
+   "id": "16rf7au",
+   "nom": "Réveillon 31/12 en comédie",
+   "du": "2026-12-31",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/reveillon-31-12-en-comedie/",
+   "src": "marignan"
+  },
+  {
    "id": "122djai",
    "nom": "Ateliers d’initiation au Musée de la Photo",
    "du": "2027-01-02",
@@ -225,6 +354,18 @@
    "type": "enfants",
    "url": "https://www.charleroi.be/agenda/ateliers-dinitiation-au-musee-de-la-photo",
    "src": "ville"
+  },
+  {
+   "id": "1nmpvb8",
+   "nom": "Cinéma : Dimanche des tout-petits - Pompon Ours : petites balades et grandes aventures",
+   "du": "2027-01-03",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "enfants",
+   "url": "https://www.quai10.be/cinema/agenda/dimanche-des-tout-petits-pompon-ours-petites-balades-et-grandes-aventures-2",
+   "src": "quai10"
   },
   {
    "id": "1k6461l",
@@ -253,6 +394,17 @@
    "url": "https://www.pba.be/spectacle/traveling-brass/",
    "complet": 1,
    "src": "pba"
+  },
+  {
+   "id": "1cwnrdh",
+   "nom": "Ciné club - Un bon petit soldat",
+   "du": "2027-01-06",
+   "lieu": "Quai10, côté Parc",
+   "lat": 50.408081,
+   "lon": 4.446468,
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/cine-club-un-bon-petit-soldat",
+   "src": "quai10"
   },
   {
    "id": "npiyys",
@@ -296,6 +448,18 @@
    "src": "rockerill"
   },
   {
+   "id": "o23wrm",
+   "nom": "Séance spéciale - The Odyssey (Cineville Best of the Year)",
+   "du": "2027-01-08",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/seance-speciale-the-odyssey-cineville-best-of-the-year",
+   "src": "quai10"
+  },
+  {
    "id": "jfk62",
    "nom": "Courir",
    "du": "2027-01-09",
@@ -324,6 +488,18 @@
    "src": "rockerill"
   },
   {
+   "id": "1olivvb",
+   "nom": "Séance spéciale - La Gradiva (Cineville Best of the Year)",
+   "du": "2027-01-09",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/seance-speciale-la-gradiva-cineville-best-of-the-year",
+   "src": "quai10"
+  },
+  {
    "id": "o7282w",
    "nom": "Val-Dieu Spirou Basket VS Zorg en Zekerheid Leiden",
    "du": "2027-01-09",
@@ -333,6 +509,18 @@
    "type": "sport",
    "url": "https://www.dome.be/agenda",
    "src": "dome"
+  },
+  {
+   "id": "mba3lh",
+   "nom": "Cinéma : Dimanche des tout-petits - Pompon Ours : petites balades et grande aventures",
+   "du": "2027-01-10",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "enfants",
+   "url": "https://www.quai10.be/cinema/agenda/dimanche-des-tout-petits-pompon-ours-petites-balades-et-grande-aventures",
+   "src": "quai10"
   },
   {
    "id": "x63f73",
@@ -346,6 +534,41 @@
    "type": "autre",
    "url": "https://www.charleroi.be/agenda/tournee-des-quartiers-lodelinsart",
    "src": "ville"
+  },
+  {
+   "id": "dsufbe",
+   "nom": "Ciné bébé à bord - En haut de la pile",
+   "du": "2027-01-11",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "enfants",
+   "url": "https://www.quai10.be/cinema/agenda/cine-bebe-a-bord-en-haut-de-la-pile",
+   "src": "quai10"
+  },
+  {
+   "id": "1vxampr",
+   "nom": "Ciné club - Fatherland",
+   "du": "2027-01-13",
+   "lieu": "Quai10, côté Parc",
+   "lat": 50.408081,
+   "lon": 4.446468,
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/cine-club-fatherland",
+   "src": "quai10"
+  },
+  {
+   "id": "x8uu9u",
+   "nom": "Cinéma : Séance spéciale - Gabin",
+   "du": "2027-01-13",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/seance-speciale-gabin",
+   "src": "quai10"
   },
   {
    "id": "nqw80z",
@@ -371,6 +594,18 @@
    "prix": "6€ > 22€",
    "url": "https://www.pba.be/spectacle/un-petit-pas-de-trop/",
    "src": "pba"
+  },
+  {
+   "id": "1r64lcy",
+   "nom": "Cinéma : Séance spéciale - Fini de rire !",
+   "du": "2027-01-14",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/seance-speciale-fini-de-rire",
+   "src": "quai10"
   },
   {
    "id": "10edd76",
@@ -442,6 +677,18 @@
    "src": "rockerill"
   },
   {
+   "id": "57y43u",
+   "nom": "Improcarolo fait son cinéma",
+   "du": "2027-01-15",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/improcarolo-fait-son-cinema-2/",
+   "src": "marignan"
+  },
+  {
    "id": "ppx77m",
    "nom": "Grande Fabrique du Carnaval 2027",
    "du": "2027-01-16",
@@ -469,6 +716,18 @@
    "src": "ville"
   },
   {
+   "id": "1v7xw61",
+   "nom": "En panne de toi",
+   "du": "2027-01-16",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/enpannedetoi/",
+   "src": "marignan"
+  },
+  {
    "id": "1i0yn0b",
    "nom": "Sporting Charleroi – Gent",
    "du": "2027-01-17",
@@ -480,6 +739,18 @@
    "type": "sport",
    "url": "https://www.sporting-charleroi.be/match/rcsc-vs-kaa-gent-17-01-27/",
    "src": "sporting"
+  },
+  {
+   "id": "d17u5m",
+   "nom": "Carmen, opéra de Bizet",
+   "du": "2027-01-17",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "concert",
+   "url": "https://www.theatremarignan.be/etn/carmen-opera-de-bizet/",
+   "src": "marignan"
   },
   {
    "id": "bf82rg",
@@ -497,6 +768,31 @@
    "src": "pba"
   },
   {
+   "id": "b2zu48",
+   "nom": "Conférence : Anne Bonnet et l’univers du textile. Au fil du tissu",
+   "du": "2027-01-19",
+   "h": "18:00",
+   "lieu": "Musée des Beaux-Arts",
+   "lat": 50.412222,
+   "lon": 4.453083,
+   "lid": "Q115773939",
+   "type": "autre",
+   "url": "https://charleroi-museum.be/anne-bonnet-et-lunivers-du-textile-au-fil-du-tissu/",
+   "src": "musees"
+  },
+  {
+   "id": "r9clwv",
+   "nom": "Cinecittà - Succederà questa notte (avant-première)",
+   "du": "2027-01-19",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/cinecitta-succedera-questa-notte-les-coeurs-affames",
+   "src": "quai10"
+  },
+  {
    "id": "1gmssg8",
    "nom": "Gert-Jan Dreessen Quartet - Angle of Incidence",
    "du": "2027-01-20",
@@ -512,6 +808,29 @@
    "src": "pba"
   },
   {
+   "id": "140ahzq",
+   "nom": "Ciné club - Succederà questa notte (Les Coeurs Affamés)",
+   "du": "2027-01-20",
+   "lieu": "Quai10, côté Parc",
+   "lat": 50.408081,
+   "lon": 4.446468,
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/cine-club-succedera-questa-notte-les-coeurs-affames",
+   "src": "quai10"
+  },
+  {
+   "id": "gqwa4v",
+   "nom": "Faites l’amour avec un belge !",
+   "du": "2027-01-20",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/faites-lamour-avec-un-belge-2/",
+   "src": "marignan"
+  },
+  {
    "id": "y8jbm",
    "nom": "BREL",
    "du": "2027-01-21",
@@ -524,6 +843,18 @@
    "url": "https://www.pba.be/spectacle/brel/",
    "complet": 1,
    "src": "pba"
+  },
+  {
+   "id": "18bnima",
+   "nom": "Ciné manette - Le Labyrinthe de Pan",
+   "du": "2027-01-21",
+   "lieu": "Quai10",
+   "lat": 50.406306,
+   "lon": 4.441139,
+   "lid": "Q47285328",
+   "type": "autre",
+   "url": "https://www.quai10.be/cinema/agenda/cine-manette-le-labyrinthe-de-pan",
+   "src": "quai10"
   },
   {
    "id": "1mzkz5",
@@ -765,6 +1096,19 @@
    "src": "pba"
   },
   {
+   "id": "3iqfs0",
+   "nom": "Les héritiers",
+   "du": "2027-01-29",
+   "au": "2027-02-20",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/les_heritiers/",
+   "src": "marignan"
+  },
+  {
    "id": "f6nct3",
    "nom": "Visite | À la découverte des œuvres d’art du PBA",
    "du": "2027-01-30",
@@ -793,6 +1137,19 @@
    "prix": "8€ > 22€",
    "url": "https://www.pba.be/spectacle/reuni-e-s/",
    "src": "pba"
+  },
+  {
+   "id": "hpg3xg",
+   "nom": "Exposition : Emmanuel Van der Auwera — JUGGERNAUT",
+   "du": "2027-01-30",
+   "au": "2027-05-09",
+   "lieu": "BPS22",
+   "lat": 50.416403,
+   "lon": 4.445864,
+   "lid": "Q2876625",
+   "type": "expo",
+   "url": "https://www.bps22.be/fr/expositions/emmanuel-van-der-auwera",
+   "src": "bps22"
   },
   {
    "id": "xxyy1y",
@@ -844,6 +1201,18 @@
    "prix": "8€ > 22€",
    "url": "https://www.pba.be/spectacle/floating/",
    "src": "pba"
+  },
+  {
+   "id": "lpft65",
+   "nom": "Exploration du Monde – Le mexique",
+   "du": "2027-02-03",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/exploration-du-monde-le-mexique/",
+   "src": "marignan"
   },
   {
    "id": "pvruhi",
@@ -934,6 +1303,16 @@
    "type": "spectacle",
    "url": "https://www.dome.be/agenda",
    "src": "dome"
+  },
+  {
+   "id": "1nl3gbv",
+   "nom": "Exposition : Révélations photographiques",
+   "du": "2027-02-06",
+   "au": "2027-05-09",
+   "lieu": "Charleroi",
+   "type": "expo",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/exposition-a-charleroi-revelations-photographiques-/57680",
+   "src": "tourisme"
   },
   {
    "id": "1lhf5oc",
@@ -1183,6 +1562,18 @@
    "src": "eden"
   },
   {
+   "id": "1g0cip7",
+   "nom": "À nos chères — Leslie Mannès",
+   "du": "2027-02-19",
+   "h": "19:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/nos-cheres",
+   "src": "danse"
+  },
+  {
    "id": "zn2gxh",
    "nom": "Guillermo Guiz",
    "du": "2027-02-19",
@@ -1194,6 +1585,18 @@
    "type": "spectacle",
    "url": "https://eden-charleroi.be/evenements/guillermo-guiz/",
    "src": "eden"
+  },
+  {
+   "id": "1w26fj9",
+   "nom": "Parterre — Volmir Cordeiro",
+   "du": "2027-02-19",
+   "h": "20:30",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/parterre",
+   "src": "danse"
   },
   {
    "id": "1wj2cft",
@@ -1345,6 +1748,29 @@
    "src": "pba"
   },
   {
+   "id": "2g38se",
+   "nom": "Dans ses rêves",
+   "du": "2027-02-28",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "enfants",
+   "url": "https://www.theatremarignan.be/etn/dans-ses-reves/",
+   "src": "marignan"
+  },
+  {
+   "id": "wh4vak",
+   "nom": "Les 10 miles (mars, jour à confirmer)",
+   "du": "2027-03-01",
+   "au": "2027-03-31",
+   "lieu": "Charleroi",
+   "type": "sport",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/course-a-pied-a-charleroi-les-10-miles/6810",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
    "id": "wrf459",
    "nom": "Le Lac des Cygnes - Ballet et Orchestre (2027)",
    "du": "2027-03-04",
@@ -1371,6 +1797,19 @@
    "src": "pba"
   },
   {
+   "id": "1gpwot0",
+   "nom": "21 Rue des Roses",
+   "du": "2027-03-08",
+   "h": "18:30",
+   "lieu": "Bois du Cazier",
+   "lat": 50.380556,
+   "lon": 4.442778,
+   "lid": "Q891068",
+   "type": "spectacle",
+   "url": "https://www.leboisducazier.be/event/21ruedesroses/?event_date=2027-03-08",
+   "src": "cazier"
+  },
+  {
    "id": "1xu4ker",
    "nom": "Margaret Hermant",
    "du": "2027-03-09",
@@ -1384,6 +1823,19 @@
    "prix": "5€ > 8€",
    "url": "https://www.pba.be/spectacle/margaret-hermant/",
    "src": "pba"
+  },
+  {
+   "id": "9i8fyj",
+   "nom": "Anne Bonnet, Mig Quinet, Odette Colon et les autres. Des artistes dans l’entonnoir de la modernité",
+   "du": "2027-03-11",
+   "h": "18:00",
+   "lieu": "Musée des Beaux-Arts",
+   "lat": 50.412222,
+   "lon": 4.453083,
+   "lid": "Q115773939",
+   "type": "autre",
+   "url": "https://charleroi-museum.be/anne-bonnet-mig-quinet-odette-colon-et-les-autres-des-artistes-dans-lentonnoir-de-la-modernite/",
+   "src": "musees"
   },
   {
    "id": "zpxqs1",
@@ -1433,10 +1885,12 @@
    "nom": "Frédérick Gravel",
    "du": "2027-03-12",
    "h": "20:00",
-   "lieu": "Hors les murs, voir le site",
+   "lieu": "Les Écuries",
    "type": "spectacle",
    "url": "https://eden-charleroi.be/evenements/frederick-gravel/",
-   "src": "eden"
+   "src": "eden",
+   "lat": 50.411127,
+   "lon": 4.452912
   },
   {
    "id": "wm5kyg",
@@ -1463,6 +1917,18 @@
    "type": "concert",
    "url": "https://www.dome.be/agenda",
    "src": "dome"
+  },
+  {
+   "id": "1bcwkjn",
+   "nom": "Kho L’impro",
+   "du": "2027-03-12",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/soiree-speciale-saint-valentin-2/",
+   "src": "marignan"
   },
   {
    "id": "cgrwl6",
@@ -1511,6 +1977,27 @@
    "type": "autre",
    "url": "https://www.charleroi.be/agenda/journee-portes-ouvertes-au-campusucharleroi",
    "src": "ville"
+  },
+  {
+   "id": "ch4r7",
+   "nom": "Le Joyeux Cabaret – Mars",
+   "du": "2027-03-13",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "concert",
+   "url": "https://www.theatremarignan.be/etn/le-joyeux-cabaret-mars/",
+   "src": "marignan"
+  },
+  {
+   "id": "adljuk",
+   "nom": "Marche saint-Martin",
+   "du": "2027-03-13",
+   "lieu": "Aiseau-Presles",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/3/jaime/patrimoine-et-culture/patrimoine-unesco-en-wallonie/calendrier-unesco/folklore-a-aiseau-marche-saint-martin/7255",
+   "src": "tourisme"
   },
   {
    "id": "1egynlp",
@@ -1607,6 +2094,19 @@
    "src": "pba"
   },
   {
+   "id": "14y5j16",
+   "nom": "SPECULARIA, des vitres chez les Gallo-Romains",
+   "du": "2027-03-18",
+   "h": "18:00",
+   "lieu": "Musée du Verre",
+   "lat": 50.380637,
+   "lon": 4.443418,
+   "lid": "Q891068",
+   "type": "autre",
+   "url": "https://charleroi-museum.be/specularia-des-vitres-chez-les-gallo-romains/",
+   "src": "musees"
+  },
+  {
    "id": "1b2wiyf",
    "nom": "Concert 100% Bach",
    "du": "2027-03-18",
@@ -1622,27 +2122,18 @@
    "src": "pba"
   },
   {
-   "id": "117se7y",
-   "nom": "Eosine + SOROR",
-   "du": "2027-03-19",
-   "h": "19:00",
-   "lieu": "Le Vecteur",
-   "lat": 50.406944,
-   "lon": 4.443889,
-   "lid": "Q108888743",
-   "type": "concert",
-   "url": "https://www.vecteur.be/evenements/eosine-soror/",
-   "src": "vecteur"
-  },
-  {
    "id": "kdiniw",
    "nom": "Eosine + SOROR",
    "du": "2027-03-19",
    "h": "20:00",
-   "lieu": "Hors les murs, voir le site",
+   "lieu": "Le Vecteur",
    "type": "concert",
    "url": "https://eden-charleroi.be/evenements/eosine-soror/",
-   "src": "eden"
+   "src": "eden",
+   "lat": 50.406944,
+   "lon": 4.443889,
+   "lid": "Q108888743",
+   "note": "L’heure diffère selon les sites (19:00 ou 20:00) : à vérifier."
   },
   {
    "id": "kwnkdf",
@@ -1655,7 +2146,21 @@
    "type": "cirque",
    "prix": "15€ > 20€",
    "url": "https://www.pba.be/spectacle/nimble/",
-   "src": "pba"
+   "src": "pba",
+   "note": "L’heure diffère selon les sites (19:00 ou 20:00) : à vérifier."
+  },
+  {
+   "id": "71ryyw",
+   "nom": "Paprika",
+   "du": "2027-03-19",
+   "au": "2027-04-11",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/le-clan-des-veuves/",
+   "src": "marignan"
   },
   {
    "id": "m3nmcj",
@@ -1862,6 +2367,28 @@
    "src": "pba"
   },
   {
+   "id": "1o8eeyo",
+   "nom": "La Cavalcade et son lancer d'oranges (avril, jour à confirmer)",
+   "du": "2027-04-01",
+   "au": "2027-04-30",
+   "lieu": "Fleurus",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/content/folklore-et-tradition-fleurus-la-cavalcade-et-son-lancer-doranges",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "xjjwnr",
+   "nom": "Marathon international et semi-marathon (avril, jour à confirmer)",
+   "du": "2027-04-01",
+   "au": "2027-04-30",
+   "lieu": "Charleroi",
+   "type": "sport",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/competition-sportive-a-charleroi-marathon-international-et-semi-marathon/50307",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
    "id": "m6cpc1",
    "nom": "Sporting Charleroi – Lommel SK",
    "du": "2027-04-03",
@@ -1959,6 +2486,16 @@
    "src": "pba"
   },
   {
+   "id": "15w3km2",
+   "nom": "Exposition : Glass Days",
+   "du": "2027-04-09",
+   "au": "2027-04-11",
+   "lieu": "Charleroi",
+   "type": "expo",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/biennale-du-verre-contemporain-a-charleroi-glass-days/51028",
+   "src": "tourisme"
+  },
+  {
    "id": "1wnmk7j",
    "nom": "Piano mania",
    "du": "2027-04-09",
@@ -2040,6 +2577,54 @@
    "src": "pba"
   },
   {
+   "id": "krlt4f",
+   "nom": "Festival de danse en Wallonie — BODJÎ",
+   "du": "2027-04-15",
+   "h": "18:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/festival-de-danse-en-wallonie",
+   "src": "danse"
+  },
+  {
+   "id": "8dpqcw",
+   "nom": "noVland — ANTON LACHKY & ELEONORE VALERE COMPANY",
+   "du": "2027-04-15",
+   "h": "20:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/novland",
+   "src": "danse"
+  },
+  {
+   "id": "iuehz0",
+   "nom": "The Gyre — TUMBLEWEED",
+   "du": "2027-04-16",
+   "h": "18:30",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/gyre",
+   "src": "danse"
+  },
+  {
+   "id": "q8usbq",
+   "nom": "g r oo v e — Soa Ratsifandrihana",
+   "du": "2027-04-16",
+   "h": "20:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/g-r-oo-v-e",
+   "src": "danse"
+  },
+  {
    "id": "1d9370k",
    "nom": "How goes the world - Histoire(s) du théâtre V",
    "du": "2027-04-16",
@@ -2083,6 +2668,18 @@
    "src": "sporting"
   },
   {
+   "id": "gr1e4h",
+   "nom": "Faites l’amour avec un belge !",
+   "du": "2027-04-18",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/faites-lamour-avec-un-belge/",
+   "src": "marignan"
+  },
+  {
    "id": "pxkl5p",
    "nom": "Félix Mendelssohn | Octuor à cordes",
    "du": "2027-04-20",
@@ -2102,12 +2699,14 @@
    "nom": "cìncali",
    "du": "2027-04-20",
    "au": "2027-05-01",
-   "lieu": "Théâtre de l’Ancre",
-   "lat": 50.406603,
-   "lon": 4.448925,
+   "lieu": "Bois du Cazier",
+   "lat": 50.380556,
+   "lon": 4.442778,
    "type": "spectacle",
    "url": "https://www.ancre.be/saisons/2026-2027/cincali",
-   "src": "ancre"
+   "src": "ancre",
+   "lid": "Q891068",
+   "h": "18:00"
   },
   {
    "id": "18djqgd",
@@ -2125,6 +2724,18 @@
    "src": "pba"
   },
   {
+   "id": "1kbgoh6",
+   "nom": "Lignes de fracture — Michèle Noiret",
+   "du": "2027-04-21",
+   "h": "20:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/lignes-de-fracture-0",
+   "src": "danse"
+  },
+  {
    "id": "xkzcl2",
    "nom": "Bach Mirror",
    "du": "2027-04-22",
@@ -2140,6 +2751,30 @@
    "src": "pba"
   },
   {
+   "id": "n1vvvv",
+   "nom": "Where is everybody ? — Platform K +ZOO/ Thomas Hauert",
+   "du": "2027-04-22",
+   "h": "20:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/where-everybody-0",
+   "src": "danse"
+  },
+  {
+   "id": "1hj81kg",
+   "nom": "Histoires en Pyjama",
+   "du": "2027-04-24",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "enfants",
+   "url": "https://www.theatremarignan.be/etn/histoires-en-pyjama/",
+   "src": "marignan"
+  },
+  {
    "id": "1s7116b",
    "nom": "Pouvoir",
    "du": "2027-04-24",
@@ -2149,6 +2784,52 @@
    "type": "enfants",
    "url": "https://www.ancre.be/saisons/2026-2027/pouvoir",
    "src": "ancre"
+  },
+  {
+   "id": "s4k40b",
+   "nom": "Visite guidée « Le Bois du Cazier, une histoire à partager entre générations » – 27 avril 2027",
+   "du": "2027-04-27",
+   "h": "14:00",
+   "lieu": "Bois du Cazier",
+   "lat": 50.380556,
+   "lon": 4.442778,
+   "lid": "Q891068",
+   "type": "autre",
+   "url": "https://www.leboisducazier.be/event/visite-guidee-le-bois-du-cazier-une-histoire-a-partager-entre-generations-27-avril-2027/?event_date=2027-04-27",
+   "src": "cazier"
+  },
+  {
+   "id": "dkgglh",
+   "nom": "20 km Thuin-Charleroi (mai, jour à confirmer)",
+   "du": "2027-05-01",
+   "au": "2027-05-31",
+   "lieu": "Thuin",
+   "type": "sport",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/competition-a-thuin-20-km-thuin-charleroi/56241",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "gfjlrs",
+   "nom": "Festival Papier Carbone (mai, jour à confirmer)",
+   "du": "2027-05-01",
+   "au": "2027-05-31",
+   "lieu": "Charleroi",
+   "type": "spectacle",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/expo-vente-papier-carbone-au-bps22-de-charleroi/32890",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "oq3dfx",
+   "nom": "Marche Saint-Roch (mai, jour à confirmer)",
+   "du": "2027-05-01",
+   "au": "2027-05-31",
+   "lieu": "Thuin",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-de-culture-et-dhistoire/thuin/grands-evenements/marche-folklorique-saint-roch-a-thuin/7500",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
   },
   {
    "id": "1ghc0n5",
@@ -2201,6 +2882,18 @@
    "src": "ancre"
   },
   {
+   "id": "1sqkd2f",
+   "nom": "TOUBOUGE — Cie Les Fées Railleuses",
+   "du": "2027-05-14",
+   "h": "10:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/toubouge",
+   "src": "danse"
+  },
+  {
    "id": "vayxlc",
    "nom": "Sporting Charleroi – KV Kortrijk",
    "du": "2027-05-15",
@@ -2212,6 +2905,43 @@
    "url": "https://www.sporting-charleroi.be/match/rcsc-vs-kv-kortijk-15-05-27/",
    "note": "Heure et jour encore à confirmer par la ligue.",
    "src": "sporting"
+  },
+  {
+   "id": "hr4kmq",
+   "nom": "Les ténors",
+   "du": "2027-05-21",
+   "au": "2027-06-13",
+   "lieu": "Théâtre Marignan",
+   "lat": 50.408762,
+   "lon": 4.440386,
+   "lid": "o1129264025",
+   "type": "spectacle",
+   "url": "https://www.theatremarignan.be/etn/le-placard/",
+   "src": "marignan"
+  },
+  {
+   "id": "u15sgb",
+   "nom": "CHOREIA — Cocoondance",
+   "du": "2027-05-22",
+   "h": "19:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/choreia",
+   "src": "danse"
+  },
+  {
+   "id": "1d63g4x",
+   "nom": "En Fanfaaare ! — Tatiana Julien",
+   "du": "2027-05-22",
+   "h": "20:30",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/en-fanfaaare",
+   "src": "danse"
   },
   {
    "id": "1sa2pn2",
@@ -2376,6 +3106,29 @@
    "src": "pba"
   },
   {
+   "id": "16gm3fq",
+   "nom": "Festival Django (juin, jour à confirmer)",
+   "du": "2027-06-01",
+   "au": "2027-06-30",
+   "lieu": "Liberchies",
+   "type": "spectacle",
+   "url": "https://visitwallonia.be/fr-be/content/festival-liberchies-festival-django",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "1fdhu16",
+   "nom": "Calentamiento — Rocío Molina",
+   "du": "2027-06-04",
+   "h": "18:00",
+   "lieu": "Les Écuries",
+   "lat": 50.411127,
+   "lon": 4.452912,
+   "type": "spectacle",
+   "url": "https://charleroi-danse.be/fr/programme/calentamiento",
+   "src": "danse"
+  },
+  {
    "id": "hd7h9u",
    "nom": "Lauréat·es Concours musical Reine Elisabeth",
    "du": "2027-06-11",
@@ -2415,6 +3168,104 @@
    "src": "pba"
   },
   {
+   "id": "12n705i",
+   "nom": "Cléb’ARTs",
+   "du": "2027-06-27",
+   "lieu": "Thuin",
+   "type": "autre",
+   "url": "https://visitwallonia.be/fr-be/content/parcours-dartistes-thuin-cleb-arts",
+   "src": "tourisme"
+  },
+  {
+   "id": "173uyh7",
+   "nom": "La Fête de la Poterie (juillet, jour à confirmer)",
+   "du": "2027-07-01",
+   "au": "2027-07-31",
+   "lieu": "Bouffioulx",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/fete-de-la-poterie-a-bouffioulx/6061",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "7vl090",
+   "nom": "Marche Saint-Roch (août, jour à confirmer)",
+   "du": "2027-08-01",
+   "au": "2027-08-31",
+   "lieu": "Ham-sur-Heure-Nalinnes",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/procession-et-marche-militaire-saint-roch/7183",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "sphwrb",
+   "nom": "Festival littéraire Livresse (septembre, jour à confirmer)",
+   "du": "2027-09-01",
+   "au": "2027-09-30",
+   "lieu": "Le Vecteur",
+   "type": "spectacle",
+   "url": "https://visitwallonia.be/fr-be/content/festival-au-vecteur-charleroi-festival-litteraire-livresse",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "8ktaog",
+   "nom": "Fête du Pardon Batellerie-Plaisance-Marine (septembre, jour à confirmer)",
+   "du": "2027-09-01",
+   "au": "2027-09-30",
+   "lieu": "Marchienne",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-de-culture-et-dhistoire/thuin/grands-evenements/fetes-du-pardon-batellerie-plaisance-marine/7450",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "113f5p6",
+   "nom": "Des Livres au Cazier",
+   "du": "2027-09-19",
+   "lieu": "Bois du Cazier",
+   "lat": 50.380556,
+   "lon": 4.442778,
+   "lid": "Q891068",
+   "type": "autre",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda-des-evenements/salon-litteraire-a-charleroi-des-livres-au-cazier-/51916",
+   "src": "tourisme"
+  },
+  {
+   "id": "1reweu2",
+   "nom": "Biennale Charleroi Danse (octobre, jour à confirmer)",
+   "du": "2027-10-01",
+   "au": "2027-10-31",
+   "lieu": "Les Écuries",
+   "type": "spectacle",
+   "url": "https://visitwallonia.be/fr-be/content/biennale-charleroi-danse",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "ti44xi",
+   "nom": "Le Festival d'orgue de Châtelet (octobre, jour à confirmer)",
+   "du": "2027-10-01",
+   "au": "2027-10-31",
+   "lieu": "Châtelet",
+   "type": "concert",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/festival-dorgues-de-chatelet/8017",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "5z7oph",
+   "nom": "Les Médiévales de l'Abbaye d'Aulne (octobre, jour à confirmer)",
+   "du": "2027-10-01",
+   "au": "2027-10-31",
+   "lieu": "Thuin",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/content/festivites-thuin-les-medievales-de-labbaye-daulne",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
    "id": "zx41cw",
    "nom": "Legend Tour by Trade Republic, du podcast au show",
    "du": "2027-11-21",
@@ -2424,6 +3275,28 @@
    "type": "spectacle",
    "url": "https://www.dome.be/agenda",
    "src": "dome"
+  },
+  {
+   "id": "1k2rorc",
+   "nom": "Marché de Noël au Bois du Cazier (décembre, jour à confirmer)",
+   "du": "2027-12-01",
+   "au": "2027-12-31",
+   "lieu": "Bois du Cazier",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/content/marche-de-noel-au-bois-du-cazier",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
+  },
+  {
+   "id": "1k5r7m6",
+   "nom": "Village de Noël au Château de Monceau à Charleroi (décembre, jour à confirmer)",
+   "du": "2027-12-01",
+   "au": "2027-12-31",
+   "lieu": "Charleroi",
+   "type": "fete",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/marche-de-noel-a-charleroi-le-village-de-noel-au-chateau-de-monceau/57547",
+   "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
+   "src": "tourisme"
   },
   {
    "id": "l2ox2e",

@@ -18,7 +18,7 @@ export const LIEUX = [
   [/mus[ée]e de la photo/i, 'Musée de la Photographie', 50.388056, 4.405833, 'Q1955717'],
   [/bps ?22/i, 'BPS22', 50.416403, 4.445864, 'Q2876625'],
   [/mus[ée]e du verre/i, 'Musée du Verre', 50.380637, 4.443418, 'Q891068'],
-  [/bois du cazier/i, 'Bois du Cazier', 50.380556, 4.442778, 'Q891068'],
+  [/bois du cazier|au cazier\b/i, 'Bois du Cazier', 50.380556, 4.442778, 'Q891068'],
   [/mus[ée]e des beaux[- ]arts/i, 'Musée des Beaux-Arts', 50.412222, 4.453083, 'Q115773939'],
   [/place verte/i, 'Place Verte', 50.407917, 4.442472, 'Q95946610'],
   [/quai ?10/i, 'Quai10', 50.406306, 4.441139, 'Q47285328'],
@@ -61,9 +61,9 @@ const ou = s => { const l = LIEUX.find(x => x[0].test(s)); return l ? {lieu: l[1
 export function genre(s) {
   const t = plat(s);
   if (/cirque|circassien/.test(t)) return 'cirque';
-  if (/basket|football|\bmatch\b|tournoi|jogging|\bmiles\b|cyclis|\bvs\b/.test(t)) return 'sport';
+  if (/basket|football|\bmatch\b|tournoi|jogging|marathon|course a pied|competition|course du|\bmiles\b|cyclis|\bvs\b/.test(t)) return 'sport';
   if (/\bexpo|vernissage/.test(t)) return 'expo';
-  if (/marche|brocante|foire|carnaval|village de noel|patinoire|fetes? de|kermesse|cortege|madeleine|quartier d.ete/.test(t)) return 'fete';
+  if (/\bmarches?\b|folklor|festivite|cavalcade|ducasse|napoleonien|brocante|foire|carnaval|village de noel|patinoire|fetes? de|kermesse|cortege|madeleine|quartier d.ete/.test(t)) return 'fete';
   if (/jeune public|enfant|atelier|jouets|ludique/.test(t)) return 'enfants';
   if (/concert|musique|musical|symphon|\bdj\b|rock|jazz|dub|lyrique|opera|classique|chanson|orgue|rhapsody/.test(t)) return 'concert';
   if (/theatre|danse|ballet|humour|spectacle|cabaret|performance|impro|slam|\bconte|magie|festival/.test(t)) return 'spectacle';
@@ -76,6 +76,9 @@ const chercher = async (u, json) => {
 };
 const attendre = ms => new Promise(f => setTimeout(f, ms));
 
+const PARC = [50.408081, 4.446468]; // Quai10 côté Parc, rue de Montigny
+// Charleroi et les communes voisines
+const AUTOUR = /charleroi|jumet|gosselies|gilly|marchienne|marcinelle|monceau|montignies|couillet|ransart|roux|dampremy|lodelinsart|goutroux|mont-sur-marchienne|chatelet|chatelineau|bouffioulx|fleurus|aiseau|gerpinnes|acoz|ham-sur-heure|thuin|courcelles|souvret|trazegnies|farciennes|fontaine-l|montigny|pont-a-celles|liberchies|bons villers/;
 // ——— lecture de chaque site (fonctions pures : du HTML vers des événements) ———
 export const LIRE = {
   pba(h) {
@@ -141,6 +144,73 @@ export const LIRE = {
       return {nom: texte(x.title.rendered), du: x.acf.match_date, h: fixe ? h : null, ...ou('mambourg'), url: x.link, type: 'sport', ...(fixe ? {} : {note: 'Heure et jour encore à confirmer par la ligue.'})};
     });
   },
+  quai10(h) {
+    return propre(h).split(/<li class="eventCard/).slice(1).map(c => {
+      c = c.split('</article>')[0];
+      const t = c.match(/eventCard__link[^>]*?href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/), d = [...c.matchAll(/<time datetime="(\d{4}-\d\d-\d\d)/g)].map(x => x[1]); if (!t || !d.length) return null;
+      const nom = texte(t[2]), parc = /Côté Parc/.test(c);
+      return {nom: /cin[ée]/i.test(nom) ? nom : 'Cinéma : ' + nom, du: d[0], au: d.at(-1), ...(parc ? {lieu: 'Quai10, côté Parc', lat: PARC[0], lon: PARC[1]} : ou('quai10')), url: t[1], type: /tout-petits|bébé|enfant|famil/i.test(nom) ? 'enfants' : genre(nom)};
+    }).filter(Boolean);
+  },
+  bps22(h) {
+    return propre(h).split(/(?=<a href="[^"]+" class="card card--exhibitions")/).slice(1).map(c => {
+      const d = [...c.matchAll(/<time datetime="(\d{4}-\d\d-\d\d)/g)].map(x => x[1]).slice(0, 2), a = texte((c.match(/<h2[^>]*>([\s\S]*?)<\/h2>/) || [])[1]), b = texte((c.match(/<\/h2>\s*<p[^>]*>([\s\S]*?)<\/p>/) || [])[1]);
+      return a && d.length ? {nom: 'Exposition : ' + a + (b ? ' — ' + b : ''), du: d[0], au: d.at(-1), ...ou('bps22'), url: c.match(/href="([^"]+)"/)[1], type: 'expo'} : null;
+    }).filter(Boolean);
+  },
+  photo(h) {
+    return propre(h).split(/<article class="(?:NewsSummary|itemCard)/).slice(1).map(c => {
+      const d = [...c.matchAll(/(\d\d)\.(\d\d)\.(\d\d)\b/g)].slice(0, 2).map(x => `20${x[3]}-${x[2]}-${x[1]}`), t = c.match(/<h[35]>([\s\S]*?)<\/h[35]>/), u = c.match(/https:\/\/www\.museephoto\.be\/news\/[^"']+/);
+      return t && d.length === 2 ? {nom: 'Exposition : ' + texte(t[1]), du: d[0], au: d[1], ...ou('musée de la photo'), url: u?.[0], type: 'expo'} : null;
+    }).filter(Boolean);
+  },
+  marignan(h) {
+    return propre(h).split('<div class="etn-event-item">').slice(1).map(c => {
+      const t = c.match(/etn-event-title"><a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/), d = [...((c.match(/etn-event-date">([\s\S]*?)<\/div>/) || [])[1] || '').matchAll(/(\d\d)\/(\d\d)\/(\d{4})/g)].map(x => `${x[3]}-${x[2]}-${x[1]}`); if (!t || !d.length) return null;
+      const nom = texte(t[2]), m = MOIS.findIndex((x, i) => new RegExp('\\b' + ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'][i] + '\\b').test(plat(nom)));
+      // doublons de travail du site, et titres dont le mois contredit la date
+      if (/copy$|notre saison/i.test(nom) || m >= 0 && m + 1 !== +d[0].slice(5, 7)) return null;
+      const g = genre(texte((c.match(/etn-event-category">([\s\S]*?)<\/div>/) || [])[1]) + ' ' + nom);
+      return {nom, du: d[0], au: d.at(-1), ...ou('marignan'), url: t[1], type: ['concert', 'enfants'].includes(g) ? g : 'spectacle'};
+    }).filter(Boolean);
+  },
+  musees(h) {
+    return propre(h).split(/<article\s/).slice(1).map(c => {
+      const t = c.match(/entry-title"[^>]*><a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/), r = texte((c.match(/entry-summary[^>]*>([\s\S]*?)<\/div>/) || [])[1]), d = r.match(/^\D{0,12}(\d\d)\/(\d\d)\/(\d{4})/); if (!t || !d) return null;
+      const l = ou(r.slice(0, 160)), cat = texte((c.match(/category-links[^>]*>([\s\S]*?)<\/span>/) || [])[1]);
+      return {nom: texte(t[2]), du: `${d[3]}-${d[2]}-${d[1]}`, h: lireHeure(r.slice(d[0].length, 60)), ...(l.lieu ? l : {lieu: 'Musées de la Ville'}), url: t[1], type: genre(cat + ' ' + texte(t[2]))};
+    }).filter(Boolean);
+  },
+  cazier(h) {
+    return propre(h).split(/<li class="col-md-4 col-sm-6 grid-item/).slice(1).map(c => {
+      const t = c.match(/<h3><a href="([^"]+event_date=(\d{4}-\d\d-\d\d))"[^>]*>([\s\S]*?)<\/a>/), q = texte((c.match(/grid-item-meta alt">([\s\S]*?)<p>/) || [])[1]), m = q.match(/(\d{1,2}):(\d\d) (am|pm)/); if (!t) return null;
+      // les activités permanentes y sont inscrites chaque jour : ce ne sont pas des événements
+      if (/all day/i.test(q) || !m || /12:00 am - 12:00 am/.test(q)) return null;
+      const nom = texte(t[3]), j = nom.match(/le (\d\d)\/(\d\d)/); if (j && t[2].slice(5) !== `${j[2]}-${j[1]}`) return null;
+      return {nom: nom.replace(/^(SPECTACLE|CINEMINE) – /, ''), du: t[2], h: `${p2(+m[1] % 12 + (m[3] === 'pm' ? 12 : 0))}:${m[2]}`, ...ou('bois du cazier'), url: t[1], type: genre(nom)};
+    }).filter(Boolean);
+  },
+  danse(h) {
+    return propre(h).split('<div class="views-row">').slice(1).filter(c => c.includes('/fr/ville/charleroi')).flatMap(c => {
+      const t = c.match(/<div class="event">\s*<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/), cat = texte((c.match(/field-discipline[^>]*>([\s\S]*?)<\/a>/) || [])[1]); if (!t || /cours|formation/i.test(cat)) return [];
+      const qui = texte((t[2].match(/class="artist">([\s\S]*?)<\/div>/) || [])[1]), quoi = texte((t[2].match(/class="show">([\s\S]*?)<\/div>/) || [])[1]), l = ou(texte((c.match(/field-lieu[^>]*>([^<]*)/) || [])[1]));
+      return [...c.matchAll(/datetime="(\d{4}-\d\d-\d\d)T(\d\d:\d\d)/g)].map(d => ({nom: quoi + (qui ? ' — ' + qui : ''), du: d[1], h: d[2], ...(l.lieu ? l : ou('charleroi danse')), url: 'https://charleroi-danse.be' + t[1], type: 'spectacle'}));
+    }).filter(e => e.nom);
+  },
+  tourisme(h) {
+    return propre(h).split(/<li class="[^"]*evenement">/).slice(1).map(c => {
+      const f = r => texte((c.match(r) || [])[1]), q = f(/class="date">([^<]*)/), com = f(/locality">([^<]*)/), tt = f(/<h2>([\s\S]*?)<\/h2>/); if (!tt || !AUTOUR.test(plat(com))) return null;
+      const b = tt.split(' | '), nom = b.length > 1 && plat(b[1]) !== plat(com) ? b[1] : b[0], expo = genre(tt) === 'expo', url = (c.match(/--link" href="([^"]*)/) || [])[1];
+      const D = [...q.matchAll(/(\d{1,2})(?:er)?(?: (?!au\b)([a-zéû]+))?(?: (\d{4}))?/g)].map(x => [x[1], x[2], x[3]]), fin = D.at(-1), p = {nom: (expo && !/expo/i.test(nom) ? 'Exposition : ' : '') + nom, url, type: genre(tt)}, l = ou(tt);
+      if (/^(le|du) /i.test(q) && fin?.[2]) { // jours connus
+        const deb = [D[0][0], D[0][1] || fin[1], D[0][2] || fin[2]], j = x => `${x[2]}-${p2(mois(x[1]) + 1)}-${p2(x[0])}`;
+        return {...p, du: j(deb), au: j(fin), ...(l.lieu ? l : {lieu: com})};
+      }
+      const m = q.match(/^([a-zéû]+) (\d{4})$/i); if (!m || mois(m[1]) < 0) return null; // seul le mois est annoncé
+      const n = mois(m[1]) + 1, dernier = new Date(Date.UTC(+m[2], n, 0)).getUTCDate();
+      return {...p, nom: `${p.nom} (${m[1]}, jour à confirmer)`, du: `${m[2]}-${p2(n)}-01`, au: `${m[2]}-${p2(n)}-${dernier}`, lieu: l.lieu || com, note: 'Seul le mois est annoncé : le jour exact n’est pas encore connu.'};
+    }).filter(Boolean);
+  },
   ville(h) {
     const o = [];
     for (const m of propre(h).matchAll(/<a[^>]+href="(https:\/\/www\.charleroi\.be\/agenda\/[^"\/]+)"[^>]*>((?:(?!<\/a>)[\s\S])*?<h3[\s\S]*?)<\/a>/g)) {
@@ -163,7 +233,7 @@ export function ficheVille(h, e = {}) {
   const j = lireDate((e.nom || '').match(/(lun|mar|mer|jeu|ven|sam|dim)\w* \d{1,2} [a-zéû]+/i)?.[0] || '', e.du); if (j && e.au && j > e.du && j <= e.au) { r.du = j; r.au = j; }
   return r;
 }
-export const NOMS = {ville: 'Ville de Charleroi', pba: 'Palais des Beaux-Arts', eden: 'Eden', rockerill: 'Rockerill', vecteur: 'Le Vecteur', ancre: 'Théâtre de l’Ancre', dome: 'Dôme de Charleroi', sporting: 'Sporting de Charleroi', ajouts: 'Ajouts'};
+export const NOMS = {quai10: 'Quai10', bps22: 'BPS22', photo: 'Musée de la Photographie', marignan: 'Théâtre Marignan', musees: 'Musées de la Ville', cazier: 'Bois du Cazier', danse: 'Charleroi danse', tourisme: 'VISITWallonia', ville: 'Ville de Charleroi', pba: 'Palais des Beaux-Arts', eden: 'Eden', rockerill: 'Rockerill', vecteur: 'Le Vecteur', ancre: 'Théâtre de l’Ancre', dome: 'Dôme de Charleroi', sporting: 'Sporting de Charleroi', ajouts: 'Ajouts'};
 
 // ——— visites des sites ———
 const SOURCES = {
@@ -172,6 +242,18 @@ const SOURCES = {
   vecteur: async () => LIRE.vecteur(await chercher('https://www.vecteur.be/agenda/')),
   dome: async () => LIRE.dome(await chercher('https://www.dome.be/agenda')),
   sporting: async () => LIRE.sporting(await chercher('https://www.sporting-charleroi.be/wp-json/wp/v2/calendrier?per_page=60&_fields=link,title,acf', true)),
+  quai10: async () => LIRE.quai10(await chercher('https://www.quai10.be/cinema/agenda')),
+  bps22: async () => LIRE.bps22(await chercher('https://www.bps22.be/fr/expositions')),
+  photo: async () => { const a = LIRE.photo(await chercher('https://www.museephoto.be/fr/expositions/ExposTemporaires-fr.html')); await attendre(800); return [...a, ...LIRE.photo(await chercher('https://www.museephoto.be/fr/expositions/ExposFutures-fr.html').catch(() => ''))]; },
+  marignan: async () => LIRE.marignan(await chercher('https://www.theatremarignan.be/spectacles/')),
+  musees: async () => LIRE.musees(await chercher('https://charleroi-museum.be/category/agenda-fr/')),
+  cazier: async () => LIRE.cazier(await chercher('https://www.leboisducazier.be/evenements/')),
+  danse: async () => LIRE.danse(await chercher('https://charleroi-danse.be/fr/agenda')),
+  tourisme: async () => { // dix secondes entre deux pages, comme demandé
+    const o = [];
+    for (let k = 0; k < 9; k++) { if (k) await attendre(10500); const l = LIRE.tourisme(await chercher('https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements' + (k ? '?page=' + k : '')).catch(e => { if (!k) throw e; return ''; })), brut = l.length; o.push(...l); if (!brut) break; }
+    return o;
+  },
   ancre: async () => { const a = +auj().slice(0, 4), s = +auj().slice(5, 7) >= 7 ? a : a - 1; return LIRE.ancre(await chercher(`https://www.ancre.be/saisons/${s}-${s + 1}`)); },
   eden: async () => { // le site demande dix secondes entre deux pages
     const o = [], [a, m] = auj().split('-').map(Number);
@@ -223,6 +305,12 @@ export function rassembler(brut, ref = auj()) {
   for (const [src, l] of Object.entries(brut)) for (const e of l) {
     const au = e.au && e.au >= e.du ? e.au : e.du; if (au < ref || e.du > plus(ref, 400)) continue;
     const x = {id: code(src + e.nom + e.du + (e.h || '')), nom: e.nom.slice(0, 140), du: e.du, ...(au !== e.du ? {au} : {}), ...(e.h ? {h: e.h} : {}), lieu: e.lieu, ...(e.salle ? {salle: e.salle} : {}), ...(e.lat ? {lat: e.lat, lon: e.lon} : {}), ...(e.lid ? {lid: e.lid} : {}), type: e.type, ...(e.prix ? {prix: e.prix.slice(0, 40)} : {}), ...(/^https?:/.test(e.url || '') ? {url: e.url} : {}), ...(e.complet ? {complet: 1} : {}), ...(e.note ? {note: e.note} : {}), src};
+    // ces deux sources reprennent des événements des salles : on les réunit même si le lieu est écrit autrement
+    const reprise = ['tourisme', 'cazier'].includes(src) && o.find(y => y.du === x.du && (pareil(y.nom, x.nom) || /carnaval/i.test(y.nom) && /carnaval/i.test(x.nom)));
+    if (reprise) { if (src === 'cazier') Object.assign(reprise, {lieu: x.lieu, lat: x.lat, lon: x.lon, lid: x.lid}); for (const k in x) if (k !== 'au') reprise[k] ??= x[k]; continue; }
+    // même spectacle annoncé par deux salles, à une heure près au plus
+    const mn = h => +h.slice(0, 2) * 60 + +h.slice(3), deux = o.find(y => y.src !== src && y.du === x.du && !y.au && !x.au && y.h && x.h && Math.abs(mn(y.h) - mn(x.h)) <= 60 && (y.lieu === x.lieu || y.lat == null || x.lat == null) && pareil(y.nom, x.nom));
+    if (deux) { if (deux.lat == null && x.lat != null) Object.assign(deux, {lieu: x.lieu, lat: x.lat, lon: x.lon, lid: x.lid}); if (deux.h !== x.h) deux.note ??= `L’heure diffère selon les sites (${[deux.h, x.h].sort().join(' ou ')}) : à vérifier.`; for (const k in x) deux[k] ??= x[k]; continue; }
     const d = o.find(y => y.id === x.id || y.du === x.du && (y.au || y.du) === (x.au || x.du) && y.lieu === x.lieu && (!y.h || !x.h || y.h === x.h) && pareil(y.nom, x.nom));
     if (d) { for (const k in x) d[k] ??= x[k]; continue; }
     o.push(x);
@@ -246,9 +334,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
     const r = secours(avant, k, l, er); brut[k] = r.l; sources[k] = r.etat;
   }));
   const geo = avant?.geo || {}; for (const k in brut) await situer(brut[k], geo);
-  const ev = rassembler(Object.fromEntries(['ajouts', 'pba', 'eden', 'rockerill', 'vecteur', 'ancre', 'dome', 'sporting', 'ville'].map(k => [k, brut[k]])));
+  const ev = rassembler(Object.fromEntries(['ajouts', 'pba', 'eden', 'rockerill', 'vecteur', 'ancre', 'dome', 'sporting', 'quai10', 'bps22', 'photo', 'marignan', 'musees', 'danse', 'ville', 'cazier', 'tourisme'].map(k => [k, brut[k]])));
   fs.writeFileSync(sortie, JSON.stringify({maj: new Date().toISOString(), sources, ev, geo}, null, 1));
   for (const [k, s] of Object.entries(sources)) console.log(s.ok ? 'ok   ' : 'PANNE', NOMS[k], s.n, s.pb || '');
   console.log(ev.length, 'événements à venir ou en cours,', ev.filter(e => e.lat).length, 'sur la carte');
-  if (Object.entries(sources).filter(([k, s]) => k !== 'ajouts' && !s.ok).length > 5) process.exit(1);
+  if (Object.entries(sources).filter(([k, s]) => k !== 'ajouts' && !s.ok).length > 9) process.exit(1);
 }

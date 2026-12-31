@@ -2,7 +2,7 @@
 
 Liste des événements affichée par l'application « Charleroi, la visite ».
 
-- Un relevé automatique lit deux fois par jour les agendas officiels : Ville de Charleroi, Palais des Beaux-Arts, Eden, Rockerill, Vecteur, Théâtre de l'Ancre, Dôme et Sporting.
+- Un relevé automatique lit deux fois par jour les agendas officiels : Ville de Charleroi, Palais des Beaux-Arts, Eden, Rockerill, Vecteur, Théâtre de l'Ancre, Dôme, Sporting, Quai10, BPS22, Musée de la Photographie, Théâtre Marignan, musées de la Ville, Bois du Cazier, Charleroi danse et VISITWallonia (folklore, brocantes et festivals des environs).
 - Il ne garde que des faits (titre, dates, lieu, prix) et un lien vers l'organisateur. Aucun texte, aucune image.
 - Si un site est en panne, ses derniers événements connus restent affichés.
 

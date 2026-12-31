@@ -20,6 +20,18 @@ const f = ficheVille('<nav>x</nav><h1>Cirque</h1><time>19.12.2026</time><time>03
 ok('fiche Ville : adresse et non le reste de la page', /P2/.test(f.lieu) && f.lat > 50, f);
 ok('fiche Ville : adresse inconnue gardée', ficheVille('<h1>T</h1><p>De 18h00 à 20h00</p><p>Gilly</p><p>Salle Truc</p><p>Rue du Test 5, 6060 Gilly</p>Ajouter au calendrier</nav>').adresse === 'Rue du Test 5, 6060 Gilly');
 ok('jour du titre', ficheVille('', {nom: 'Carnaval 2027 — Mardi 09 février', du: '2026-12-26', au: '2027-02-09'}).du === '2027-02-09');
+const tour = (d, c, t) => LIRE.tourisme(`<ul><li class="col evenement"><a class="x catalogue-elto--item--link" href="https://v.be/1"></a><div class="date">${d}</div><span class="locality">${c}</span><h2> ${t}</h2></li></ul>`)[0];
+const t1 = tour('Du 09 au 20 février 2027', 'Charleroi', 'Folklore à Charleroi | Carnaval'), t2 = tour('juin 2027', 'Charleroi', 'Festivité à Charleroi | La Brocante des Quais'), t3 = tour('Du 26 septembre 2026 au 03 janvier 2027', 'Charleroi', 'Exposition à Charleroi | Untel');
+ok('tourisme : périodes', t1.du === '2027-02-09' && t1.au === '2027-02-20' && t3.du === '2026-09-26' && t3.au === '2027-01-03' && tour('Le 13 mars 2027', 'Aiseau-Presles', 'Folklore | Marche').du === '2027-03-13', [t1, t3]);
+ok('tourisme : mois seul signalé, sans position', /juin, jour à confirmer/.test(t2.nom) && t2.au === '2027-06-30' && !!t2.note && !t2.lat && t2.type === 'fete', t2);
+ok('tourisme : communes éloignées écartées', !tour('juin 2027', 'Partout en Wallonie', 'A | B') && !tour('juin 2027', 'Morlanwelz', 'A | B'));
+const caz = (q, d, n) => LIRE.cazier(`<li class="col-md-4 col-sm-6 grid-item x"><h3><a href="https://c.be/event/a/?event_date=${d}">${n}</a></h3><div class="meta-data grid-item-meta alt"><div>${q}</div></div><p>x</p></li>`)[0];
+ok('Cazier : heure, permanents et périmés écartés', caz('lundi, 6:30 pm - 8:00 pm', '2027-03-08', 'SPECTACLE &#8211; Test')?.h === '18:30' && !caz('All Day', '2027-01-01', 'X') && !caz('jeudi, 6:00 pm - 8:00 pm', '2026-12-31', 'Conférence le 22/09'));
+const mar = (d, n) => LIRE.marignan(`<div class="etn-event-item"><div class="etn-event-category"><span>Jeune public</span></div><h3 class="etn-title etn-event-title"><a href="https://m.be"> ${n}</a></h3><div class="etn-event-date"><span>${d}</span></div></div>`)[0];
+ok('Marignan : date contredite par le titre écartée', mar('28/02/2027', 'Rêves')?.type === 'enfants' && !mar('13/03/2027', 'Cabaret – Avril') && !mar('28/02/2027', 'Rêves &#8211; Copy'));
+ok('Ciné Le Parc distinct du Quai10', LIRE.quai10('<li class="eventCard | c"><article><time datetime="2027-01-06"></time><a class="eventCard__link | f" href="https://q.be">Ciné club</a><small>Côté Parc</small></article></li>')[0].lieu === 'Quai10, côté Parc');
+const reu = rassembler({ancre: [{nom: 'cìncali', du: '2027-04-20', au: '2027-05-01', lieu: 'Théâtre de l’Ancre', type: 'spectacle'}], cazier: [{nom: 'Le spectacle Cincali', du: '2027-04-20', h: '18:00', lieu: 'Bois du Cazier', type: 'spectacle'}], tourisme: [{nom: 'Exposition : JUGGERNAUT', du: '2027-01-30', lieu: 'Charleroi', type: 'expo'}]}, R);
+ok('reprises réunies, vrai lieu gardé', reu.length === 2 && reu.find(x => x.au)?.lieu === 'Bois du Cazier', reu);
 const e = (nom, du, x) => ({nom, du, lieu: 'Eden', type: 'concert', url: 'https://x.be', ...x});
 const r = rassembler({pba: [e('Grand concert de gala', '2027-01-10', {h: '20:00'}), e('Vieux', '2026-12-01')], ville: [e('Concert de gala', '2027-01-10', {prix: '5 €'}), e('Expo longue', '2026-10-01', {au: '2027-03-01'}), e('Autre soirée jazz', '2027-01-10')]}, R);
 ok('doublons réunis, passés retirés, en cours gardés', r.length === 3 && r[0].nom === 'Expo longue' && r.find(x => x.h)?.prix === '5 €', r);
@@ -30,4 +42,6 @@ const body = "### Nom de l'événement\n\nCirque Truc\n\n### Type\n\nCirque\n\n#
 const t = lireTicket({author_association: 'OWNER', body}, R);
 ok('ajout par formulaire', t?.nom === 'Cirque Truc' && t.du === '2027-02-14' && t.au === '2027-02-14' && t.h === '15:00' && t.type === 'cirque' && t.lat > 50 && t.url === 'https://cirque.be', t);
 ok('ajout d’un inconnu ignoré', lireTicket({author_association: 'NONE', body}, R) === null);
+const dx = rassembler({eden: [{nom: 'Frédérick Gravel', du: '2027-03-12', h: '20:00', lieu: 'Hors les murs', type: 'concert'}], pba: [{nom: 'Nimble', du: '2027-03-19', h: '20:00', lieu: 'Les Écuries', lat: 50.4, lon: 4.4, type: 'spectacle'}, {nom: 'Nimble', du: '2027-03-19', h: '14:00', lieu: 'Les Écuries', lat: 50.4, lon: 4.4, type: 'spectacle'}], danse: [{nom: 'Chansons — Frédérick Gravel', du: '2027-03-12', h: '20:00', lieu: 'Les Écuries', lat: 50.4, lon: 4.4, type: 'spectacle'}, {nom: 'Nimble — Untel', du: '2027-03-19', h: '19:00', lieu: 'Les Écuries', lat: 50.4, lon: 4.4, type: 'spectacle'}]}, R);
+ok('double annonce réunie, heures divergentes signalées', dx.length === 3 && dx[0].lat === 50.4 && /19:00 ou 20:00/.test(dx.find(e => e.h === '20:00' && e.nom === 'Nimble').note), dx);
 console.log(ko ? ko + ' échec(s)' : 'TOUT EST BON'); process.exit(ko ? 1 : 0);
