@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T11:58:45.319Z",
+ "maj": "2026-12-31T18:45:50.651Z",
  "sources": {
   "ajouts": {
    "ok": true,
@@ -21,6 +21,11 @@
    "le": "2026-12-31",
    "n": 87
   },
+  "bps22": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 2
+  },
   "vecteur": {
    "ok": true,
    "le": "2026-12-31",
@@ -30,11 +35,6 @@
    "ok": true,
    "le": "2026-12-31",
    "n": 12
-  },
-  "bps22": {
-   "ok": true,
-   "le": "2026-12-31",
-   "n": 2
   },
   "danse": {
    "ok": true,
@@ -46,25 +46,25 @@
    "le": "2026-12-31",
    "n": 15
   },
-  "musees": {
+  "photo": {
    "ok": true,
    "le": "2026-12-31",
-   "n": 3
+   "n": 18
   },
   "sporting": {
    "ok": true,
    "le": "2026-12-31",
    "n": 18
   },
+  "musees": {
+   "ok": true,
+   "le": "2026-12-31",
+   "n": 3
+  },
   "ancre": {
    "ok": true,
    "le": "2026-12-31",
    "n": 11
-  },
-  "photo": {
-   "ok": true,
-   "le": "2026-12-31",
-   "n": 18
   },
   "cazier": {
    "ok": true,
@@ -1311,7 +1311,7 @@
    "au": "2027-05-09",
    "lieu": "Charleroi",
    "type": "expo",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/exposition-a-charleroi-revelations-photographiques-/57680",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda-des-evenements/exposition-a-charleroi-revelations-photographiques-/57680",
    "src": "tourisme"
   },
   {
@@ -2827,7 +2827,7 @@
    "au": "2027-05-31",
    "lieu": "Thuin",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-de-culture-et-dhistoire/thuin/grands-evenements/marche-folklorique-saint-roch-a-thuin/7500",
+   "url": "https://visitwallonia.be/fr-be/3/jaime/le-patrimoine-et-la-culture/unesco/a-vivre/marche-folklorique-saint-roch-a-thuin/7500",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3183,7 +3183,7 @@
    "au": "2027-07-31",
    "lieu": "Bouffioulx",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/fete-de-la-poterie-a-bouffioulx/6061",
+   "url": "https://visitwallonia.be/fr-be/content/festivite-bouffioulx-la-fete-de-la-poterie",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3194,7 +3194,7 @@
    "au": "2027-08-31",
    "lieu": "Ham-sur-Heure-Nalinnes",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/procession-et-marche-militaire-saint-roch/7183",
+   "url": "https://visitwallonia.be/fr-be/content/folklore-ham-sur-heure-marche-saint-roch",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3216,7 +3216,7 @@
    "au": "2027-09-30",
    "lieu": "Marchienne",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-de-culture-et-dhistoire/thuin/grands-evenements/fetes-du-pardon-batellerie-plaisance-marine/7450",
+   "url": "https://visitwallonia.be/fr-be/content/festivite-marchienne-au-pont-fete-du-pardon-batellerie-plaisance-marine",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3283,7 +3283,7 @@
    "au": "2027-12-31",
    "lieu": "Bois du Cazier",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/content/marche-de-noel-au-bois-du-cazier",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/marche-de-noel-au-bois-du-cazier/35327",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
