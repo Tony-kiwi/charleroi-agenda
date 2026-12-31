@@ -1,0 +1,36 @@
+name: Agenda de Charleroi
+on:
+  schedule:
+    - cron: "17 3,11 * * *" # deux fois par jour
+  issues:
+    types: [opened, edited, closed, reopened, labeled]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: agenda
+  cancel-in-progress: false
+jobs:
+  relever:
+    # un ticket ne lance le relevé que s'il vient du propriétaire ou d'un collaborateur
+    if: github.event_name != 'issues' || contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node essais.mjs
+      - run: node releve.mjs
+        env:
+          DEPOT: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "agenda"
+          git config user.email "agenda@users.noreply.github.com"
+          git add evenements.json
+          git diff --cached --quiet || (git commit -m "Agenda mis à jour" && git push)

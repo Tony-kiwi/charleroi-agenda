@@ -1,0 +1,55 @@
+name: Ajouter un événement
+description: Concert, cirque, foire, brocante… Il apparaîtra dans l'application quelques minutes plus tard.
+title: "Événement : "
+labels: ["evenement"]
+body:
+  - type: input
+    id: nom
+    attributes:
+      label: Nom de l'événement
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Concert, Spectacle, Cirque, Exposition, Sport, Fête ou foire, Enfants, Autre]
+    validations:
+      required: true
+  - type: input
+    id: du
+    attributes:
+      label: Premier jour
+      placeholder: 14/02/2027
+    validations:
+      required: true
+  - type: input
+    id: au
+    attributes:
+      label: Dernier jour
+      description: Laissez vide si l'événement dure un seul jour.
+  - type: input
+    id: heure
+    attributes:
+      label: Heure de début
+      placeholder: 20h00
+  - type: input
+    id: lieu
+    attributes:
+      label: Lieu ou adresse
+      placeholder: Place Verte, ou Rue de l'Ancre 2, 6000 Charleroi
+    validations:
+      required: true
+  - type: input
+    id: position
+    attributes:
+      label: Position sur la carte
+      description: Facultatif. Par exemple 50.4079, 4.4425
+  - type: input
+    id: prix
+    attributes:
+      label: Prix
+  - type: input
+    id: lien
+    attributes:
+      label: Lien de l'organisateur
