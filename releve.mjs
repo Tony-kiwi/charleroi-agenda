@@ -70,7 +70,9 @@ export function genre(s) {
   return 'autre';
 }
 const chercher = async (u, json) => {
-  const r = await fetch(u, {headers: UA, signal: AbortSignal.timeout(30000)});
+  const lire = () => fetch(u, {headers: UA, signal: AbortSignal.timeout(30000)});
+  // une seule nouvelle tentative, et seulement si la connexion a été coupée ; un refus du site est respecté
+  const r = await lire().catch(async () => { await attendre(12000); return lire(); }).catch(e => { throw Error(`${e.cause?.code || e.name} ${new URL(u).hostname}`); });
   if (!r.ok) throw Error(`${r.status} ${u}`);
   return json ? r.json() : r.text();
 };
