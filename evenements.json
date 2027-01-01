@@ -1,106 +1,93 @@
 {
- "maj": "2026-12-31T18:45:50.651Z",
+ "maj": "2027-01-01T11:03:16.082Z",
  "sources": {
   "ajouts": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 0
   },
   "rockerill": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 10
   },
   "dome": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 19
   },
   "pba": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 87
-  },
-  "bps22": {
-   "ok": true,
-   "le": "2026-12-31",
-   "n": 2
   },
   "vecteur": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 2
   },
-  "quai10": {
+  "bps22": {
    "ok": true,
-   "le": "2026-12-31",
-   "n": 12
-  },
-  "danse": {
-   "ok": true,
-   "le": "2026-12-31",
-   "n": 15
+   "le": "2027-01-01",
+   "n": 2
   },
   "marignan": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 15
+  },
+  "danse": {
+   "ok": true,
+   "le": "2027-01-01",
+   "n": 15
+  },
+  "musees": {
+   "ok": true,
+   "le": "2027-01-01",
+   "n": 3
   },
   "photo": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 18
   },
   "sporting": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 18
   },
-  "musees": {
+  "quai10": {
    "ok": true,
-   "le": "2026-12-31",
-   "n": 3
+   "le": "2027-01-01",
+   "n": 12
   },
   "ancre": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 11
   },
   "cazier": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 3
   },
   "eden": {
    "ok": true,
-   "le": "2026-12-31",
-   "n": 22
+   "le": "2027-01-01",
+   "n": 32
   },
   "ville": {
    "ok": true,
-   "le": "2026-12-31",
-   "n": 26
+   "le": "2027-01-01",
+   "n": 27
   },
   "tourisme": {
    "ok": true,
-   "le": "2026-12-31",
+   "le": "2027-01-01",
    "n": 46
   }
  },
  "ev": [
-  {
-   "id": "noaxgf",
-   "nom": "Bois du Cazier : programme de la commémoration du 70ᵉ anniversaire de la catastrophe",
-   "du": "2026-03-10",
-   "au": "2026-12-31",
-   "lieu": "Bois du Cazier",
-   "lat": 50.380556,
-   "lon": 4.442778,
-   "lid": "Q891068",
-   "type": "autre",
-   "url": "https://www.charleroi.be/agenda/bois-du-cazier-programme-de-la-commemoration-du-70-anniversaire-de-la-catastrophe-du-bois-du-cazier",
-   "src": "ville"
-  },
   {
    "id": "1xuj8ub",
    "nom": "Exposition : Anita Molinero — Sculpture is not dead",
@@ -330,18 +317,6 @@
    "type": "enfants",
    "url": "https://www.charleroi.be/agenda/parcours-ludique-historique-et-artistique-au-bois-du-cazier",
    "src": "ville"
-  },
-  {
-   "id": "16rf7au",
-   "nom": "Réveillon 31/12 en comédie",
-   "du": "2026-12-31",
-   "lieu": "Théâtre Marignan",
-   "lat": 50.408762,
-   "lon": 4.440386,
-   "lid": "o1129264025",
-   "type": "spectacle",
-   "url": "https://www.theatremarignan.be/etn/reveillon-31-12-en-comedie/",
-   "src": "marignan"
   },
   {
    "id": "122djai",
@@ -1311,7 +1286,7 @@
    "au": "2027-05-09",
    "lieu": "Charleroi",
    "type": "expo",
-   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda-des-evenements/exposition-a-charleroi-revelations-photographiques-/57680",
+   "url": "https://visitwallonia.be/fr-be/content/exposition-charleroi-revelations-photographiques",
    "src": "tourisme"
   },
   {
@@ -1386,6 +1361,16 @@
    "prix": "8€ > 22€",
    "url": "https://www.pba.be/spectacle/le-poids-des-fourmis/",
    "src": "pba"
+  },
+  {
+   "id": "1snf8cl",
+   "nom": "Huit jeudis pour nourrir sa réflexion à Charleroi",
+   "du": "2027-02-11",
+   "h": "14:00",
+   "lieu": "Charleroi",
+   "type": "autre",
+   "url": "https://www.charleroi.be/agenda/huit-jeudis-pour-nourrir-sa-reflexion-a-charleroi",
+   "src": "ville"
   },
   {
    "id": "1ay4toi",
@@ -1766,7 +1751,7 @@
    "au": "2027-03-31",
    "lieu": "Charleroi",
    "type": "sport",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/course-a-pied-a-charleroi-les-10-miles/6810",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/course-a-pied-a-charleroi-les-10-miles/6810",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -2367,13 +2352,26 @@
    "src": "pba"
   },
   {
+   "id": "suhtgg",
+   "nom": "Les veilleuses",
+   "du": "2027-04-01",
+   "h": "20:00",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "spectacle",
+   "url": "https://eden-charleroi.be/evenements/les-veilleuses-2/",
+   "src": "eden"
+  },
+  {
    "id": "1o8eeyo",
    "nom": "La Cavalcade et son lancer d'oranges (avril, jour à confirmer)",
    "du": "2027-04-01",
    "au": "2027-04-30",
    "lieu": "Fleurus",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/content/folklore-et-tradition-fleurus-la-cavalcade-et-son-lancer-doranges",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/folklore-et-tradition-a-fleurus-la-cavalcade-et-son-lancer-doranges/7123",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -2384,9 +2382,22 @@
    "au": "2027-04-30",
    "lieu": "Charleroi",
    "type": "sport",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/competition-sportive-a-charleroi-marathon-international-et-semi-marathon/50307",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda-des-evenements/competition-sportive-a-charleroi-marathon-international-et-semi-marathon/50307",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
+  },
+  {
+   "id": "o7m6ar",
+   "nom": "Finale du Championnat Wallon de Breaking",
+   "du": "2027-04-03",
+   "h": "12:00",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "spectacle",
+   "url": "https://eden-charleroi.be/evenements/la-finale-du-championnat-wallon-de-breaking/",
+   "src": "eden"
   },
   {
    "id": "m6cpc1",
@@ -2471,6 +2482,19 @@
    "src": "pba"
   },
   {
+   "id": "1d9a1jg",
+   "nom": "Emerge! 2027",
+   "du": "2027-04-09",
+   "h": "19:00",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "concert",
+   "url": "https://eden-charleroi.be/evenements/emerge-2027/",
+   "src": "eden"
+  },
+  {
    "id": "11miu4",
    "nom": "Sentinelles",
    "du": "2027-04-09",
@@ -2486,14 +2510,17 @@
    "src": "pba"
   },
   {
-   "id": "15w3km2",
-   "nom": "Exposition : Glass Days",
+   "id": "1vy02lz",
+   "nom": "Glass Days 2027",
    "du": "2027-04-09",
    "au": "2027-04-11",
-   "lieu": "Charleroi",
-   "type": "expo",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/biennale-du-verre-contemporain-a-charleroi-glass-days/51028",
-   "src": "tourisme"
+   "lieu": "Musée du Verre",
+   "lat": 50.380637,
+   "lon": 4.443418,
+   "lid": "Q891068",
+   "type": "autre",
+   "url": "https://www.charleroi.be/agenda/glass-days-2027",
+   "src": "ville"
   },
   {
    "id": "1wnmk7j",
@@ -2577,6 +2604,19 @@
    "src": "pba"
   },
   {
+   "id": "u2erd4",
+   "nom": "Tribun(s) de la Plaide! 2027",
+   "du": "2027-04-15",
+   "h": "13:30",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "autre",
+   "url": "https://eden-charleroi.be/evenements/tribuns-de-la-plaide-2027/",
+   "src": "eden"
+  },
+  {
    "id": "krlt4f",
    "nom": "Festival de danse en Wallonie — BODJÎ",
    "du": "2027-04-15",
@@ -2589,16 +2629,16 @@
    "src": "danse"
   },
   {
-   "id": "8dpqcw",
-   "nom": "noVland — ANTON LACHKY & ELEONORE VALERE COMPANY",
+   "id": "1a3196o",
+   "nom": "noVLand",
    "du": "2027-04-15",
    "h": "20:00",
    "lieu": "Les Écuries",
+   "type": "enfants",
+   "url": "https://eden-charleroi.be/evenements/novland/",
+   "src": "eden",
    "lat": 50.411127,
-   "lon": 4.452912,
-   "type": "spectacle",
-   "url": "https://charleroi-danse.be/fr/programme/novland",
-   "src": "danse"
+   "lon": 4.452912
   },
   {
    "id": "iuehz0",
@@ -2668,6 +2708,19 @@
    "src": "sporting"
   },
   {
+   "id": "1hwacdp",
+   "nom": "Les Goûters 26/27",
+   "du": "2027-04-18",
+   "h": "14:00",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "enfants",
+   "url": "https://eden-charleroi.be/evenements/les-gouters-26-27/",
+   "src": "eden"
+  },
+  {
    "id": "gr1e4h",
    "nom": "Faites l’amour avec un belge !",
    "du": "2027-04-18",
@@ -2678,6 +2731,19 @@
    "type": "spectacle",
    "url": "https://www.theatremarignan.be/etn/faites-lamour-avec-un-belge/",
    "src": "marignan"
+  },
+  {
+   "id": "v7oc70",
+   "nom": "Formation au mécénat d’entreprise",
+   "du": "2027-04-20",
+   "h": "09:30",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "autre",
+   "url": "https://eden-charleroi.be/evenements/formation-au-mecenat-dentreprise/",
+   "src": "eden"
   },
   {
    "id": "pxkl5p",
@@ -2751,6 +2817,19 @@
    "src": "pba"
   },
   {
+   "id": "o9c5ie",
+   "nom": "Slam de poésie",
+   "du": "2027-04-22",
+   "h": "19:30",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "spectacle",
+   "url": "https://eden-charleroi.be/evenements/slam-de-poesie-5/",
+   "src": "eden"
+  },
+  {
    "id": "n1vvvv",
    "nom": "Where is everybody ? — Platform K +ZOO/ Thomas Hauert",
    "du": "2027-04-22",
@@ -2761,6 +2840,32 @@
    "type": "spectacle",
    "url": "https://charleroi-danse.be/fr/programme/where-everybody-0",
    "src": "danse"
+  },
+  {
+   "id": "n7uua8",
+   "nom": "Bilal Hassani",
+   "du": "2027-04-23",
+   "h": "20:00",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "concert",
+   "url": "https://eden-charleroi.be/evenements/bilal-hassani/",
+   "src": "eden"
+  },
+  {
+   "id": "1tjuuyl",
+   "nom": "Youssef Swatt’s",
+   "du": "2027-04-24",
+   "h": "20:00",
+   "lieu": "Eden",
+   "lat": 50.41086,
+   "lon": 4.44141,
+   "lid": "Q31431808",
+   "type": "concert",
+   "url": "https://eden-charleroi.be/evenements/youssef-swatts/",
+   "src": "eden"
   },
   {
    "id": "1hj81kg",
@@ -2805,7 +2910,7 @@
    "au": "2027-05-31",
    "lieu": "Thuin",
    "type": "sport",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/competition-a-thuin-20-km-thuin-charleroi/56241",
+   "url": "https://visitwallonia.be/fr-be/content/course-pied-thuin-20-km-thuin-charleroi",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -2816,7 +2921,7 @@
    "au": "2027-05-31",
    "lieu": "Charleroi",
    "type": "spectacle",
-   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/expo-vente-papier-carbone-au-bps22-de-charleroi/32890",
+   "url": "https://visitwallonia.be/fr-be/content/festival-papier-carbone-charleroi",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3173,7 +3278,7 @@
    "du": "2027-06-27",
    "lieu": "Thuin",
    "type": "autre",
-   "url": "https://visitwallonia.be/fr-be/content/parcours-dartistes-thuin-cleb-arts",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/parcours-dartistes-a-thuin-clebarts/53907",
    "src": "tourisme"
   },
   {
@@ -3183,7 +3288,7 @@
    "au": "2027-07-31",
    "lieu": "Bouffioulx",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/content/festivite-bouffioulx-la-fete-de-la-poterie",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-dart/charleroi/grands-evenements/place-aux-artistes-fete-de-la-poterie-a-bouffioulx/6061",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3194,7 +3299,7 @@
    "au": "2027-08-31",
    "lieu": "Ham-sur-Heure-Nalinnes",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/content/folklore-ham-sur-heure-marche-saint-roch",
+   "url": "https://visitwallonia.be/fr-be/3/jaime/le-patrimoine-et-la-culture/unesco/a-vivre/procession-et-marche-militaire-saint-roch/7183",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3205,7 +3310,7 @@
    "au": "2027-09-30",
    "lieu": "Le Vecteur",
    "type": "spectacle",
-   "url": "https://visitwallonia.be/fr-be/content/festival-au-vecteur-charleroi-festival-litteraire-livresse",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda-des-evenements/festival-au-vecteur-a-charleroi-festival-litteraire-livresse/47174",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3216,7 +3321,7 @@
    "au": "2027-09-30",
    "lieu": "Marchienne",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/content/festivite-marchienne-au-pont-fete-du-pardon-batellerie-plaisance-marine",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/fetes-du-pardon-batellerie-plaisance-marine/7450",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3261,7 +3366,7 @@
    "au": "2027-10-31",
    "lieu": "Thuin",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/content/festivites-thuin-les-medievales-de-labbaye-daulne",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/festivites-a-thuin-les-medievales-de-labbaye-daulne/46735",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3283,7 +3388,7 @@
    "au": "2027-12-31",
    "lieu": "Bois du Cazier",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/marche-de-noel-au-bois-du-cazier/35327",
+   "url": "https://visitwallonia.be/fr-be/content/marche-de-noel-au-bois-du-cazier",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3294,7 +3399,7 @@
    "au": "2027-12-31",
    "lieu": "Charleroi",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/marche-de-noel-a-charleroi-le-village-de-noel-au-chateau-de-monceau/57547",
+   "url": "https://visitwallonia.be/fr-be/content/village-de-noel-au-chateau-de-monceau-charleroi",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
