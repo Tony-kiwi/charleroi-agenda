@@ -1,90 +1,90 @@
 {
- "maj": "2027-01-01T18:52:43.274Z",
+ "maj": "2027-01-02T10:22:37.410Z",
  "sources": {
   "ajouts": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 0
   },
   "rockerill": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 10
   },
   "dome": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 19
   },
   "pba": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 87
-  },
-  "bps22": {
-   "ok": true,
-   "le": "2027-01-01",
-   "n": 2
   },
   "vecteur": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
+   "n": 2
+  },
+  "bps22": {
+   "ok": true,
+   "le": "2027-01-02",
    "n": 2
   },
   "danse": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 15
   },
-  "marignan": {
+  "photo": {
    "ok": true,
-   "le": "2027-01-01",
-   "n": 15
+   "le": "2027-01-02",
+   "n": 18
+  },
+  "sporting": {
+   "ok": true,
+   "le": "2027-01-02",
+   "n": 18
   },
   "musees": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 3
   },
   "quai10": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 12
-  },
-  "photo": {
-   "ok": true,
-   "le": "2027-01-01",
-   "n": 18
   },
   "ancre": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 11
-  },
-  "sporting": {
-   "ok": true,
-   "le": "2027-01-01",
-   "n": 18
   },
   "cazier": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 3
   },
-  "eden": {
+  "marignan": {
    "ok": false,
    "le": "2027-01-01",
-   "n": 30,
-   "pb": "aucun événement lu"
+   "n": 14,
+   "pb": "UND_ERR_CONNECT_TIMEOUT www.theatremarignan.be"
+  },
+  "eden": {
+   "ok": true,
+   "le": "2027-01-02",
+   "n": 32
   },
   "ville": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 27
   },
   "tourisme": {
    "ok": true,
-   "le": "2027-01-01",
+   "le": "2027-01-02",
    "n": 46
   }
  },
@@ -1752,7 +1752,7 @@
    "au": "2027-03-31",
    "lieu": "Charleroi",
    "type": "sport",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/course-a-pied-a-charleroi-les-10-miles/6810",
+   "url": "https://visitwallonia.be/fr-be/content/course-pied-charleroi-les-10-miles",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -1872,11 +1872,11 @@
    "du": "2027-03-12",
    "h": "20:00",
    "lieu": "Les Écuries",
-   "lat": 50.411127,
-   "lon": 4.452912,
    "type": "spectacle",
    "url": "https://eden-charleroi.be/evenements/frederick-gravel/",
-   "src": "eden"
+   "src": "eden",
+   "lat": 50.411127,
+   "lon": 4.452912
   },
   {
    "id": "wm5kyg",
@@ -2113,13 +2113,13 @@
    "du": "2027-03-19",
    "h": "20:00",
    "lieu": "Le Vecteur",
+   "type": "concert",
+   "url": "https://eden-charleroi.be/evenements/eosine-soror/",
+   "src": "eden",
    "lat": 50.406944,
    "lon": 4.443889,
    "lid": "Q108888743",
-   "type": "concert",
-   "url": "https://eden-charleroi.be/evenements/eosine-soror/",
-   "note": "L’heure diffère selon les sites (19:00 ou 20:00) : à vérifier.",
-   "src": "eden"
+   "note": "L’heure diffère selon les sites (19:00 ou 20:00) : à vérifier."
   },
   {
    "id": "kwnkdf",
@@ -2372,7 +2372,7 @@
    "au": "2027-04-30",
    "lieu": "Fleurus",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/je-suis/en-famille/evenements/folklore-et-tradition-a-fleurus-la-cavalcade/7123",
+   "url": "https://visitwallonia.be/fr-be/content/folklore-et-tradition-fleurus-la-cavalcade-et-son-lancer-doranges",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -2383,7 +2383,7 @@
    "au": "2027-04-30",
    "lieu": "Charleroi",
    "type": "sport",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/thuin/grands-evenements/competition-sportive-a-charleroi-marathon-international-et-semi-marathon/50307",
+   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/competition-sportive-a-charleroi-marathon-international-et-semi-marathon/50307",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -2635,11 +2635,11 @@
    "du": "2027-04-15",
    "h": "20:00",
    "lieu": "Les Écuries",
-   "lat": 50.411127,
-   "lon": 4.452912,
    "type": "enfants",
    "url": "https://eden-charleroi.be/evenements/novland/",
-   "src": "eden"
+   "src": "eden",
+   "lat": 50.411127,
+   "lon": 4.452912
   },
   {
    "id": "iuehz0",
@@ -3279,7 +3279,7 @@
    "du": "2027-06-27",
    "lieu": "Thuin",
    "type": "autre",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/parcours-dartistes-a-thuin-clebarts/53907",
+   "url": "https://visitwallonia.be/fr-be/content/parcours-dartistes-thuin-cleb-arts",
    "src": "tourisme"
   },
   {
@@ -3289,7 +3289,7 @@
    "au": "2027-07-31",
    "lieu": "Bouffioulx",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/fete-de-la-poterie-a-bouffioulx/6061",
+   "url": "https://visitwallonia.be/fr-be/content/festivite-bouffioulx-la-fete-de-la-poterie",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3300,7 +3300,7 @@
    "au": "2027-08-31",
    "lieu": "Ham-sur-Heure-Nalinnes",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/content/folklore-ham-sur-heure-marche-saint-roch",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda/procession-et-marche-militaire-saint-roch/7183",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3311,7 +3311,7 @@
    "au": "2027-09-30",
    "lieu": "Le Vecteur",
    "type": "spectacle",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/festival-au-vecteur-a-charleroi-festival-litteraire-livresse/47174",
+   "url": "https://visitwallonia.be/fr-be/content/festival-au-vecteur-charleroi-festival-litteraire-livresse",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3322,7 +3322,7 @@
    "au": "2027-09-30",
    "lieu": "Marchienne",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-dart/charleroi/grands-evenements/fetes-du-pardon-batellerie-plaisance-marine/7450",
+   "url": "https://visitwallonia.be/fr-be/content/festivite-marchienne-au-pont-fete-du-pardon-batellerie-plaisance-marine",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
@@ -3335,7 +3335,7 @@
    "lon": 4.442778,
    "lid": "Q891068",
    "type": "autre",
-   "url": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/charleroi/grands-evenements/salon-litteraire-a-charleroi-des-livres-au-cazier-/51916",
+   "url": "https://visitwallonia.be/fr-be/content/salon-litteraire-charleroi-des-livres-au-cazier",
    "src": "tourisme"
   },
   {
@@ -3367,7 +3367,7 @@
    "au": "2027-10-31",
    "lieu": "Thuin",
    "type": "fete",
-   "url": "https://visitwallonia.be/fr-be/content/festivites-thuin-les-medievales-de-labbaye-daulne",
+   "url": "https://visitwallonia.be/fr-be/3/que-faire/agenda-des-evenements/festivites-a-thuin-les-medievales-de-labbaye-daulne/46735",
    "note": "Seul le mois est annoncé : le jour exact n’est pas encore connu.",
    "src": "tourisme"
   },
